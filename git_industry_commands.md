@@ -287,7 +287,81 @@ Purpose :Merges a branch while always creating a new merge commit, even if fast-
 Example:git merge --no-ff feature
 Screenshot:![alt text](image-38.png)
 
-<!--  -->
+<!-- 8. Remote Repository Commands -->
+<!-- 1.git remote -->
+Command name :git remote
+Syntax : git remote
+Purpose :Displays the list of remote repositories connected to the local repository.
+Example:git remote
+Screenshot:![alt text](image-25.png)
+
+<!-- 2.git remote -v -->
+Command name :git remote -v
+Syntax : git remote -v
+Purpose :Shows remote repositories along with their URLs.
+Example:git remote -v
+Screenshot:![alt text](image-26.png)
+
+<!-- 3.git remote add -->
+Command name :git remote add
+Syntax : git remote add <name> <repository-url>
+Purpose :Adds a new remote repository.
+Example:git remote -v
+Screenshot:![alt text](image-27.png)
+
+<!-- 4.git remote remove -->
+Command name :git remote remove 
+Syntax : git remote add <name> <repository-url>
+Purpose :Adds a new remote repository.
+Example:git remote -v
+Screenshot:![alt text](image-27.png)
+<!-- 5.git fetch-->
+Command name : git fetch
+Syntax : git fetch
+Purpose : Retrieves updates from the remote repository without merging them.
+Example : git fetch
+Screenshot: alt text
+<>
+Command name : git fetch --all
+Syntax : git fetch --all
+Purpose : Fetches updates from all remote repositories.
+Example : git fetch --all
+Screenshot: alt text
+
+Command name : git pull
+Syntax : git pull
+Purpose : Fetches and merges changes from the remote repository into the current branch.
+Example : git pull origin main
+Screenshot: alt text
+
+Command name : git pull --rebase
+Syntax : git pull --rebase
+Purpose : Fetches changes and applies them on top of local commits using rebase instead of merge.
+Example : git pull --rebase origin main
+Screenshot: alt text
+
+Command name : git push
+Syntax : git push
+Purpose : Uploads local commits to the remote repository.
+Example : git push origin main
+Screenshot: alt text
+
+Command name : git push -u origin branch-name
+Syntax : git push -u origin <branch-name>
+Purpose : Pushes a branch and sets it as the upstream branch for future pushes.
+Example : git push -u origin main
+Screenshot: alt text
+
+Command name : git push --force
+Syntax : git push --force
+Purpose : Forces pushing changes to the remote repository, overwriting history (use carefully).
+Example : git push --force origin main
+Screenshot: alt text
+
+
+
+
+
 
 
 
